@@ -1,5 +1,8 @@
 # Blacked
 
+<img width="1542" height="844" alt="image" src="https://github.com/user-attachments/assets/249ea87b-3461-4338-9aed-5d399a40f894" />
+
+
 A multi-purpose Roblox utility script packed with fun, creative, and experimental features—built purely for messing around, testing, and sandbox utility rather than competitive gain.
 
 Features
@@ -26,3 +29,5 @@ Usage
 Disclaimer
 
 This project is intended for educational, testing, and private-server entertainment purposes only. Please respect game creators and platform terms of service when using third-party utilities.
+
+
